@@ -146,6 +146,7 @@ This is a curated list about tools for everything from productivity to hosting t
 - DMarcian - https://dmarcian.com/dmarc-tools/
 - Mail Trap (for testing only) - https://mailtrap.io/
 - Email Validation API - https://www.abstractapi.com/email-verification-validation-api
+- FairValid - https://fairvalid.com - Email verification through web and API; 300 shared free credits monthly for eligible accounts, with paid top-ups.
 
 ### Notification (Push, SMS etc) Service for Developers
 - OneSignal - https://onesignal.com
