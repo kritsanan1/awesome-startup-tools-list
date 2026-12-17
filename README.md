@@ -126,6 +126,7 @@ This is a curated list about tools for everything from productivity to hosting t
 - CryptoMator - https://cryptomator.org/
 - WinScp - https://winscp.net
 - Putty - http://www.putty.org/
+- BestJSON - https://bestjson.com/ - Free browser-local JSON formatter, validator and syntax-repair preview; no account required.
 
 ### Testing and Code Insights
 - Sauce Labs - https://saucelabs.com/
