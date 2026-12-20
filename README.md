@@ -270,6 +270,7 @@ This is a curated list about tools for everything from productivity to hosting t
 - Google Keep - https://keep.google.com
 - Capacities - https://capacities.io
 - Obsidian - https://obsidian.md/
+- ReMynd - https://remyndai.com
 
 ### Documentation & Collaboration
 - Atlassian Confluence - https://www.atlassian.com/software/confluence
